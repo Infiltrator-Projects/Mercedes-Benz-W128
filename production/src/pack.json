@@ -1,0 +1,267 @@
+{
+  "id": "900000128",
+  "repo": "Mercedes-Benz-W128",
+  "pack": "W128",
+  "series": 128,
+  "brand": "MB",
+  "mark": "W128",
+  "title": "Mercedes-Benz W128 — 220 SE",
+  "note": "Mercedes-Benz W128 — 220 SE covers 3 configurations with in-game availability spanning 1958–1959. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W128 — 220 SE covers 3 configurations with in-game availability spanning 1958–1959. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2"
+  ],
+  "gears": 4,
+  "rpm": 20,
+  "cylinders": 6,
+  "vehicles": {
+    "w128_220se": {
+      "name": "Mercedes-Benz 220 SE (W128)",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 220 SE (W128)\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.30900",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.30900",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.28000",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.28000",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.30000",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.30000",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.29000",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.29000",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.35200",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 160",
+        "$MOVEMENT_POWER_KW 85",
+        "$MOVEMENT_EMPTY_WEIGHT 1.370",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1958 1959",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 160,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        32.0,
+        67.2,
+        112.0,
+        160.0
+      ],
+      "source": {
+        "main": "24c52a263e3222b9d3b32a2d",
+        "lod1": "73a7bbcf3cf8ed2b627f8e1b"
+      }
+    },
+    "w128_220se_coupe": {
+      "name": "Mercedes-Benz 220 SE (W128) - Coupé",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 220 SE (W128) - Coupé\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.28900",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.28900",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.26000",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.26000",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28000",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28000",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.27000",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.27000",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33200",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 160",
+        "$MOVEMENT_POWER_KW 85",
+        "$MOVEMENT_EMPTY_WEIGHT 1.420",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1958 1959",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 160,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        32.0,
+        67.2,
+        112.0,
+        160.0
+      ],
+      "source": {
+        "main": "007a1727dc6cdbd22a9bbdf5",
+        "lod1": "157e1dc601adb07eb94e1481"
+      }
+    },
+    "w128_220se_cabriolet": {
+      "name": "Mercedes-Benz 220 SE (W128) - Cabriolet",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 220 SE (W128) - Cabriolet\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.28900",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.28900",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.26000",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.26000",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28000",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28000",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.27000",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.27000",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33200",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 160",
+        "$MOVEMENT_POWER_KW 85",
+        "$MOVEMENT_EMPTY_WEIGHT 1.460",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1958 1959",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 160,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        32.0,
+        67.2,
+        112.0,
+        160.0
+      ],
+      "source": {
+        "main": "eeaecd34f5e150362e1f69e2",
+        "lod1": "e15d5a80a7e69d1b202892b6"
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "6": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "7": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "8": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "9": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "10": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "11": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    }
+  }
+}
