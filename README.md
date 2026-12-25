@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W128 — 220 SE](previewimage.png)
 
+## History
+
+In September 1958 Mercedes-Benz added a small but significant letter to the badge of its six-cylinder Ponton. The E in **220 SE** stood for *Einspritzung*, the German word for fuel injection. The body looked much like that of the 220 S, but under the bonnet a Bosch mechanical injection system took the place of the twin carburettors.
+
+The injected 2.2-litre straight-six initially delivered 115 PS. Mercedes-Benz offered it in the saloon, coupé and cabriolet, giving the three cars their own internal designation, W128. The two-door bodies had a shorter wheelbase and a lower roofline than the saloon.
+
+The three versions had quite different production lives. The arrival of the new Fintail saloons in 1959 brought the Ponton 220 SE saloon’s brief career to a close. The coupé and cabriolet retained the rounded Ponton shape until November 1960, bridging the change between two generations of Mercedes-Benz styling.
+
 ## Installation
 
 1. [Download 900000128.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W128/raw/refs/heads/main/production/900000128.zip).
