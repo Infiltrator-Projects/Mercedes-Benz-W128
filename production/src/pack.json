@@ -22,15 +22,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.30900",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.30900",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.28000",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.28000",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.30000",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.30000",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.29000",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.29000",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.35200",
+        "$LIGHT_FORWARD 0.65500 0.75500 2.32500",
+        "$LIGHT_FORWARD -0.65500 0.75500 2.32500",
+        "$LIGHT_BLINKER 0.65500 0.93980 2.12800",
+        "$LIGHT_BLINKER -0.65500 0.93980 2.12800",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.29000",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.29000",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.28300",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.28300",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.33000",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 160",
         "$MOVEMENT_POWER_KW 85",
@@ -59,8 +59,7 @@
         160.0
       ],
       "source": {
-        "main": "24c52a263e3222b9d3b32a2d",
-        "lod1": "73a7bbcf3cf8ed2b627f8e1b"
+        "section": "W128"
       }
     },
     "w128_220se_coupe": {
@@ -70,15 +69,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.28900",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.28900",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.26000",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.26000",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28000",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28000",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.27000",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.27000",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33200",
+        "$LIGHT_FORWARD 0.65500 0.75500 2.30000",
+        "$LIGHT_FORWARD -0.65500 0.75500 2.30000",
+        "$LIGHT_BLINKER 0.65500 0.94321 2.10300",
+        "$LIGHT_BLINKER -0.65500 0.94321 2.10300",
+        "$LIGHT_BACKWARD 0.73100 0.62200 -2.26500",
+        "$LIGHT_BACKWARD -0.73100 0.62200 -2.26500",
+        "$LIGHT_BLINKER 0.73100 0.71700 -2.25800",
+        "$LIGHT_BLINKER -0.73100 0.71700 -2.25800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.30500",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 160",
         "$MOVEMENT_POWER_KW 85",
@@ -107,8 +106,7 @@
         160.0
       ],
       "source": {
-        "main": "007a1727dc6cdbd22a9bbdf5",
-        "lod1": "157e1dc601adb07eb94e1481"
+        "section": "coupe"
       }
     },
     "w128_220se_cabriolet": {
@@ -118,15 +116,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.28900",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.28900",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.26000",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.26000",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28000",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28000",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.27000",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.27000",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33200",
+        "$LIGHT_FORWARD 0.65500 0.75500 2.30000",
+        "$LIGHT_FORWARD -0.65500 0.75500 2.30000",
+        "$LIGHT_BLINKER 0.65500 0.97213 2.10300",
+        "$LIGHT_BLINKER -0.65500 0.97213 2.10300",
+        "$LIGHT_BACKWARD 0.73100 0.62200 -2.26500",
+        "$LIGHT_BACKWARD -0.73100 0.62200 -2.26500",
+        "$LIGHT_BLINKER 0.73100 0.71700 -2.25800",
+        "$LIGHT_BLINKER -0.73100 0.71700 -2.25800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.30500",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 160",
         "$MOVEMENT_POWER_KW 85",
@@ -155,8 +153,7 @@
         160.0
       ],
       "source": {
-        "main": "eeaecd34f5e150362e1f69e2",
-        "lod1": "e15d5a80a7e69d1b202892b6"
+        "section": "cab"
       }
     }
   },
