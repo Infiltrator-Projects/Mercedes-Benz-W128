@@ -1,0 +1,39 @@
+{
+  "kind": "car",
+  "map": {
+    "w128_220se": "x128",
+    "w128_220se_coupe": "x128",
+    "w128_220se_cabriolet": "x128"
+  },
+  "profiles": {
+    "x128": {
+      "side": [
+        80,
+        71,
+        45,
+        65,
+        51,
+        50,
+        93,
+        47,
+        104,
+        33,
+        116,
+        30,
+        137,
+        30,
+        150,
+        33,
+        166,
+        47,
+        188,
+        50,
+        194,
+        65
+      ],
+      "references": [
+        "https://www.classic-trader.com/uk/cars/listing/mercedes-benz/ponton/220-se/1958/432181"
+      ]
+    }
+  }
+}

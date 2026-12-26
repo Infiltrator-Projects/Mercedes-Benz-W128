@@ -14,8 +14,8 @@ The three versions had quite different production lives. The arrival of the new 
 
 ## Installation
 
-1. [Download 900000128.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W128/raw/refs/heads/main/production/900000128.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000128.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W128/raw/refs/heads/main/production/900000128.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000128/workshopconfig.ini`.
 
 ## Vehicles
